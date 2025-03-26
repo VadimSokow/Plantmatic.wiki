@@ -1,0 +1,55 @@
+# Szenario
+- Pflanze gießen, weil:
+	- zu anstregend
+	- Urlaub
+	- blöder Nachbar
+- Indoor Topfpflanze
+	- **das einfachste**
+	- Bodenfeuchtigkeit -> ob er zu trocken ist
+	- Gießen
+		- Manuell
+		- LED (RGB) Anzeige
+			- Grün -> Rot | Gut -> Schlecht
+	- Helligkeit, Temperatur, Luftfeuchte
+
+# Anforderung
+- Hardware
+	- Raspberry PI 4B
+	- Netzteil für Raspi
+	- Sensoren:
+		- Temperatur
+		- Luftfeuchte
+		- Helligkeit (Photodiode)
+		- Bodenfeuchtigkeitssensor
+	- Sonstiges
+		- RGB LED (5mm)
+		- Kabellage (kleine Kabel mit Stecker / Buchse)
+		- Breadboard
+		- Widerstände
+		- ggf. Was man so braucht (Kondensatoren, Transistoren)
+- Software
+	- Plantmatic AquaLeaf mit PlantSenseOS
+		- Sensoren lesen (GPIO)
+		- Internetz (WLAN)
+			- MQTT Connection
+			- Data publish
+			- Subscribe für Config, Gießen Command
+		- UUID
+		- Init
+			- Geräte ID (von IoT Hub?)
+			- Publish to new Device Topic
+			- Dashboard einstellen -> an das Gerät (Geräte Topic)
+			- Lossenden
+		- Nach Config LED steuern (Trockenheit)
+	- Dashboard
+		- Plantmatic Controller verwalten
+			- Hinzufügen (was für ne Pflanze)
+			- Löschen
+			- Bearbeiten
+		- Liste aller Pflanzen
+			- Indikator für das Gießen
+			- default Sotierung nach indikator
+		- Detailansicht
+			- Statistik aller Sensoren (vgl. Grafana)
+			- Buttons (Optional)
+				- Gießen mit Zeit, Volumen (Flusssensor) oder Bodenfeuchtenziel
