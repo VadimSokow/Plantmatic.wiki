@@ -1,4 +1,4 @@
-Azure Funktionen sind die Funktionen, die ohne weitere Konfigurationen geschrieben werden können und auch ohne diese Funktionieren
+Azure Funktionen sind die Funktionen, die ohne weitere Konfigurationen geschrieben werden können und auch ohne diese funktionieren.
 
 Um eine neue Azure Funktion zu erstellen gibt man in Powershell folgenden command ein:
 
