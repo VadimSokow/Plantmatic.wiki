@@ -29,7 +29,7 @@
 },
 ```
 <mark>Max. und Min. Werte für Temperatur, Licht und Luftfeuchtigkeit können wir nicht beeinflussen. Braucht der Pi die überhaupt?</mark>
-### Allgemeine Message
+### Allgemeine Messages
 ```Json
 {
   "command": "PUMP_CONTROL",
