@@ -39,12 +39,12 @@
 
 **null** nur bei schweren Sensorfehlern oder Defekten. Normale einmalige Lesefehler werden im Device abgefangen und es wird erneut gemessen.
 
-| Variablenname | Datentyp | Einheit | Sensor | Genauigkeit | Messbereich |
-| -------- | ------- | ------- | ------- | ------- | ------- |
-| temperature_celsius | integer / null | °C | DHT11 | +-2°C | 0 - 50°C |
-| humidity_percent | integer / null | % | DHT11 | +-5% | 20 - 90% |
-| soil_moisture_percent | integer / null | % | capacitive soil moisture sensor v1.2 | / | 0 - 100% (muss selbst kalibriert werden) |
-| light_level_percent | integer / null | % | KY-018, LDR | / | 0 - 100% (muss selbst kalibriert werden) |
+| Variablenname | Datentyp | Einheit | Sensor | Genauigkeit | Messbereich | Protokoll
+| -------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| temperature_celsius | integer / null | °C | DHT11 | +-2°C | 0 - 50°C | 1 wire bus |
+| humidity_percent | integer / null | % | DHT11 | +-5% | 20 - 90% | 1 wire bus |
+| soil_moisture_percent | integer / null | % | capacitive soil moisture sensor v1.2 | / | 0 - 100% (muss selbst kalibriert werden) | Analog/I²C über ADC |
+| light_level_percent | integer / null | % | KY-018, LDR | / | 0 - 100% (muss selbst kalibriert werden) | Analog/I²C über ADC |
 | pump_on | bool |
 | led_color | ? |
 | send_Frequency | integer | Sekunden |
@@ -67,3 +67,5 @@ https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Sensor_Modul_D
 https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Pinout.pdf?v=1608546232
 https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Connection_Diagrams.pdf?v=1608546235
 
+![](https://www.berrybase.de/thumbnail/9e/25/2c/1729501851/KY-018LDRFotowiderstandsModulmitanalogemAusgang-111688_1920x1920.jpg?ts=1729501852)
+https://www.berrybase.de/ky-018-ldr-fotowiderstands-modul-mit-analogem-ausgang
