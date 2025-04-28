@@ -53,13 +53,16 @@
 
 # Sensoren Pins
 ![](https://t1.daumcdn.net/cfile/tistory/221C39505651994E13)
+
 https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf?srsltid=AfmBOop9T8603chbdRWQN3Byfaq4FcXGXjKT3GmIfrFBtg0BZmhWKapn
 https://wiki.hshl.de/wiki/index.php/Temperatur-_und_Feuchtigkeitssensor_DHT11
 
 ![](https://www.az-delivery.de/cdn/shop/products/ads1115-adc-modul-16bit-4-kanale-fur-raspberry-pi-700071.jpg?v=1679398263&width=1200)
+
 https://www.ti.com/lit/ds/symlink/ads1115.pdf?ts=1745869294718&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252Fde-de%252FADS1115
 
 ![](https://lastminuteengineers.com/wp-content/uploads/arduino/Capacitive-Soil-Moisture-Sensor-Pinout.png)
+
 https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Sensor_Modul_Datenblatt_AZ-Delivery_Vertriebs_GmbH.pdf?v=1608545956
 https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Pinout.pdf?v=1608546232
 https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Connection_Diagrams.pdf?v=1608546235
