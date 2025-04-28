@@ -70,4 +70,5 @@ https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Connection_Dia
 ![](https://www.berrybase.de/thumbnail/9e/25/2c/1729501851/KY-018LDRFotowiderstandsModulmitanalogemAusgang-111688_1920x1920.jpg?ts=1729501852)
 https://www.berrybase.de/ky-018-ldr-fotowiderstands-modul-mit-analogem-ausgang
 
-![PlantmaticVerkabelung](https://github.com/user-attachments/assets/5b15d305-ba25-46fd-9417-2798d9afa6f8)
+![circuit_image](https://github.com/user-attachments/assets/6ca6358e-eb0e-4d42-8643-a752931ad48a)
+
