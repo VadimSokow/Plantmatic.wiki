@@ -16,19 +16,12 @@
 "Config": {
   {
     "send_Frequency": "5",
-    "plant_name": "Kaktus",
     "max_humidity_percent": 55,
     "min_humidity_percent": 15,
-    "max_soil_moisture_percent": 45,
-    "min_soil_moisture_percent": 10,
-    "max_temperature_celsius": 35,
-    "min_temperature_celsius": 18,
-    "max_light_level_percent": 99,
-    "min_light_level_percent": 33,
   }
 },
 ```
-<mark>Max. und Min. Werte für Temperatur, Licht und Luftfeuchtigkeit können wir nicht beeinflussen. Braucht der Pi die überhaupt?</mark>
+<mark>max_light_level_percent","min_light_level_percent" Vielleicht mit LED Ring beeinflussbar.</mark>
 ### Allgemeine Messages
 ```Json
 {
