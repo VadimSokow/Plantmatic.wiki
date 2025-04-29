@@ -41,6 +41,7 @@ Die Datenbank ist eine CosmosDB, mit mehreren Containern, also Sammlungen von Da
 | **Pfad**         | `/api/v1/devices`                                       |
 | **Auth**         | User, Bearer Token (JWT)                                |
 | **Beschreibung** | Listet alle Geräte auf, auf die der Nutzer Zugriff hat. |
+
 **Antwort** (200 OK)
 ```json
 {
@@ -65,6 +66,7 @@ Die Datenbank ist eine CosmosDB, mit mehreren Containern, also Sammlungen von Da
 | Parameter        | `id: string` - die Geräte ID, wie im IoT Hub            |
 | **Auth**         | User, Bearer Token (JWT)                                |
 | **Beschreibung** | Listet alle Geräte auf, auf die der Nutzer Zugriff hat. |
+
 **Antwort** (200 OK)
 ```json
 {
@@ -102,12 +104,13 @@ Die Datenbank ist eine CosmosDB, mit mehreren Containern, also Sammlungen von Da
 
 | Feld             | Beschreibung                                            |
 | ---------------- | ------------------------------------------------------- |
-| **Name**         | `deviceDetails`                                         |
+| **Name**         | `deviceConfig`                                          |
 | **Methode**      | POST                                                    |
 | **Pfad**         | `/api/v1/device/{id}/config`                            |
 | Parameter        | `id: string` - die Geräte ID, wie im IoT Hub            |
 | **Auth**         | User, Bearer Token (JWT)                                |
 | **Beschreibung** | Listet alle Geräte auf, auf die der Nutzer Zugriff hat. |
+
 **Request Body**
 ```json
 {
@@ -136,6 +139,7 @@ Die Datenbank ist eine CosmosDB, mit mehreren Containern, also Sammlungen von Da
 | Parameter        | `id: string` - die Geräte ID, wie im IoT Hub        |
 | **Auth**         | User, Bearer Token (JWT)                            |
 | **Beschreibung** | Gibt den letzten bekannten Zustand des Gerätes aus. |
+
 **Antwort** (200 OK)
 ```json
 {
@@ -166,6 +170,7 @@ Die Datenbank ist eine CosmosDB, mit mehreren Containern, also Sammlungen von Da
 | Parameter        | `id: string` - die Geräte ID, wie im IoT Hub<br>`from: long` - Startzeitpunkt in Unix Timestamp<br>`to: long` - Endzeitpunkt in Unix Timestamp<br>(beide in Sekunden) |
 | **Auth**         | User, Bearer Token (JWT)                                                                                                                                              |
 | **Beschreibung** | Gibt den letzten bekannten Zustand des Gerätes aus.                                                                                                                   |
+
 **Antwort** (200 OK)
 ```json
 {
@@ -198,6 +203,7 @@ Die Datenbank ist eine CosmosDB, mit mehreren Containern, also Sammlungen von Da
 | Parameter        | `id: string` - die Geräte ID, wie im IoT Hub<br>`timeout: int` - max Zeit (Sekunden) welche auf eine Antwort gewartet wird. (1 - 3) |
 | **Auth**         | User, Bearer Token (JWT)                                                                                                            |
 | **Beschreibung** | Fordert vom Gerät den neusten Zustand an.                                                                                           |
+
 **Antwort** (200 OK)
 Wenn innerhalb des `timeouts` das Ergebnis vorliegt:
 ```json
@@ -231,6 +237,7 @@ Wenn die Anfrage erstellt wurde, aber das Ergebnis noch nicht vorliegt.
 | Parameter        | `id: string` - die Geräte ID, wie im IoT Hub |
 | **Auth**         | User, Bearer Token (JWT)                     |
 | **Beschreibung** | Fordert vom Gerät den neusten Zustand an.    |
+
 **Request Body**
 Starten der Pumpe, `duration` in Sekunden und `> 0`:
 ```json
