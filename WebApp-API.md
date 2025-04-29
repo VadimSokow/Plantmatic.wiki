@@ -202,7 +202,7 @@ Die Datenbank ist eine CosmosDB, mit mehreren Containern, also Sammlungen von Da
 | **Pfad**         | `/api/v1/device/{id}/state/request?timeout`                                                                                         |
 | Parameter        | `id: string` - die Geräte ID, wie im IoT Hub<br>`timeout: int` - max Zeit (Sekunden) welche auf eine Antwort gewartet wird. (1 - 3) |
 | **Auth**         | User, Bearer Token (JWT)                                                                                                            |
-| **Beschreibung** | Fordert vom Gerät den neusten Zustand an. Meldet diesen zurück, sollte er innerhalb des `timeout`s aufgelöst werden konnte, sonst eine Bestätigung für die Anforderung.                                                                                          |
+| **Beschreibung** | Fordert vom Gerät den neusten Zustand an. Meldet diesen zurück, sollte er innerhalb des `timeout` aufgelöst werden, sonst eine Bestätigung für die Anforderung.                                                                                          |
 
 **Antwort** (200 OK)
 Wenn innerhalb des `timeouts` das Ergebnis vorliegt:
