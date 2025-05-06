@@ -10,7 +10,7 @@ Die Azure Function-App dient als Sammlung sämtlicher Azure Functions. Sie biete
 
 # Microsoft Entra External ID (Mandant)
 
-Bei Microsoft Entra External ID handelt es sich um einen Identitätsanbieter von Microsoft. Seine Funktionsweise ist ähnlich zu Azure AD B2C (Was erbarmungslos von Winzigweich ohne Vorwarnung getötet wurde) , dem Vorgänger dieses Anbieters. Man braucht einen Entra External ID Mandanten und eine App-Registrierung (davon die Client-ID) mit geheimen Clientenschlüssel in diesem. Unabhängig davon braucht man ebenfalls einen Benutzerflow. All dies muss man in einer Azure-Anwendung angeben, wenn man für diese eine Authentifizierung einrichtet (und diese auch anbietet). Die Einrichtung von den genannten Elementen kann aber auch bei der Erstellung der Authentifizierung erfolgen und ist nicht zwingend vorher notwendig. 
+Bei Microsoft Entra External ID handelt es sich um einen Identitätsanbieter von Microsoft. Seine Funktionsweise ist ähnlich zu Azure AD B2C, dem Vorgänger dieses Anbieters. Man braucht einen Entra External ID Mandanten und eine App-Registrierung (davon die Client-ID) mit geheimen Clientenschlüssel in diesem. Unabhängig davon braucht man ebenfalls einen Benutzerflow. All dies muss man in einer Azure-Anwendung angeben, wenn man für diese eine Authentifizierung einrichtet (und diese auch anbietet). Die Einrichtung von den genannten Elementen kann aber auch bei der Erstellung der Authentifizierung erfolgen und ist nicht zwingend vorher notwendig. 
 
 # IoT-Hub
 
