@@ -20,6 +20,6 @@ Das IoT-Hub übernimmt die zentrale Rolle bei der Kommunikation zwischen der Clo
 
 Die statische Web App dient der Entwicklung von Web-Apps, die kein serverseitiges Rendering benötigen (in diesem Projekt z.B. mit Vue). Hierbei handelt es sich jedoch nicht um einen herkömmlichen Web-Server. Die API wird über eine serverlose Architektur bereitgestellt (dies ist mit Azure Functions möglich). 
 
-#Azure Python SDK
+# Azure Python SDK
 
 bliblablub 
