@@ -1,5 +1,8 @@
 # JSON-Objekte
 ## Alle Werte plus Status Beispiel
+
+## Device Twin
+Zur Configuration des Raspi.
 ### Reported
 Aktuelle Config des Raspi.
 ```json
@@ -19,18 +22,35 @@ Config die erwartet wird. Zum Beispiel Nutzer ändert die Frequenz in der Messda
 }
 ```
 <mark>max_light_level_percent","min_light_level_percent" Vielleicht mit LED Ring beeinflussbar.</mark>
-### Allgemeine Messages
+## Allgemeine Messages
+Methode mit der die aktuellen Messwerte an das IoTHub gesendet werden. 
 ```Json
 {
-  "command": "PUMP_CONTROL",
-  "action": "START",
-  "duration_seconds": 5.0
-}
-{
-  "command": "PUMP_CONTROL",
-  "action": "STOP"
+	"last_watered": Unix Timestamp 
+	"temperature_celsius": 23,
+	"humidity_percent": 55,
+	"soil_moisture_percent": 45,
+	"light_level_percent": 75,
 }
 ```
+##Direct Methode
+Methode mit der man auf dem Client direkt eine Methode aufrufen kann. 
+
+- Bewässerung für Sekunden:
+	- name: ???
+	- payload: ???
+		
+- Bewässerung bis Feuchtigkeit:
+	- name: ???
+	- payload: ???
+		
+- Response (direkt nach Erhalt der Request, wartet nicht bis fertig bewässert!)
+	Status 200 -> ok
+	Status 404 -> Methoden name Falsch
+	Status 400  -> Payload ist defekt (Bad Request)
+
+
+
 
 # Datentypen und Einheiten
 
