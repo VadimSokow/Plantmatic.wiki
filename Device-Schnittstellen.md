@@ -1,17 +1,16 @@
 # JSON-Objekte
 ## Alle Werte plus Status Beispiel
 ### Reported
+Aktuelle Config des Raspi.
 ```json
 {
-  "temperature_celsius": 23,
-  "humidity_percent": 55,
-  "soil_moisture_percent": 45,
-  "light_level_percent": 75,
-  "pump_on": true,
-  "led_color": ""
+	"measuring_interval": 300 (Sekunden)
+	"min_humidity": 20
+	"max_humidity": 100
 }
 ```
 ### Desired
+Config die erwartet wird. Zum Beispiel Nutzer ändert die Frequenz in der Messdaten gesendet werden sollen. 
 ```json
 {
 	"measuring_interval": 300 (Sekunden)
