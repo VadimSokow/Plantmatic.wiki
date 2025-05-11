@@ -13,13 +13,11 @@
 ```
 ### Desired
 ```json
-"Config": {
-  {
-    "send_Frequency": "5",
-    "max_humidity_percent": 55,
-    "min_humidity_percent": 15,
-  }
-},
+{
+	"measuring_interval": 300 (Sekunden)
+	"min_humidity": 20
+	"max_humidity": 100
+}
 ```
 <mark>max_light_level_percent","min_light_level_percent" Vielleicht mit LED Ring beeinflussbar.</mark>
 ### Allgemeine Messages
