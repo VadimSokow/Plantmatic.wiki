@@ -33,7 +33,7 @@ Methode mit der die aktuellen Messwerte an das IoTHub gesendet werden.
 	"light_level_percent": 75,
 }
 ```
-##Direct Methode
+## Direct Methode
 Methode mit der man auf dem Client direkt eine Methode aufrufen kann. 
 
 - Bewässerung für Sekunden:
