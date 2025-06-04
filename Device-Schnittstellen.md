@@ -61,7 +61,7 @@ Methode mit der man auf dem Client direkt eine Methode aufrufen kann.
 | temperature_celsius | integer / null | °C | DHT11 | +-2°C | 0 - 50°C | 1 wire bus |
 | humidity_percent | integer / null | % | DHT11 | +-5% | 20 - 90% | 1 wire bus |
 | soil_moisture_percent | integer / null | % | capacitive soil moisture sensor v1.2 | / | 0 - 100% (muss selbst kalibriert werden) | Analog/I²C über ADC |
-| light_level_percent | integer / null | % | KY-018, LDR | / | 0 - 100% (muss selbst kalibriert werden) | Analog/I²C über ADC |
+| light_level_percent | integer / null | Lux | KY-018, LDR | / | 0 - ? (muss selbst kalibriert werden) | Analog/I²C über ADC |
 | pump_on | bool |
 | led_color | ? |
 | send_Frequency | integer | Sekunden |
