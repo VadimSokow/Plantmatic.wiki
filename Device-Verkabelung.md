@@ -1,1 +1,2 @@
-![circuit_image](https://github.com/user-attachments/assets/181f2e6d-7f5b-4211-b880-f4ad36a3b06c)
+
+![circuit_image](https://github.com/user-attachments/assets/78885573-6048-4af7-876b-2acaaf88293b)
