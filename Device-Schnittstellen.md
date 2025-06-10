@@ -88,5 +88,9 @@ https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Connection_Dia
 https://www.berrybase.de/ky-018-ldr-fotowiderstands-modul-mit-analogem-ausgang
 Sensor ist nicht perfekt linear (Siehe Dokumentation für die Kurve).
 Funktion in Device ist eine Annäherung durch eine lineare Funktion.
+Sensor Dunkel -> 0Lux -> 3.3V von 3.3V
+Sensor Hell -> 800Lux -> 0.2V von 3.3V
+Sensor hell nicht wirklich ausreichend für Pflanzen. (Bis zu 3000Lux benötigt für mache Pflanzen)
+Spannung aber schon an der Grenze -> für höhere Lux werte und genauere Messungen besseren Sensor kaufen.
 
 
