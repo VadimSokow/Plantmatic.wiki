@@ -92,5 +92,6 @@ Sensor Dunkel -> 0Lux -> 3.3V von 3.3V
 Sensor Hell -> 800Lux -> 0.2V von 3.3V
 Sensor hell nicht wirklich ausreichend für Pflanzen. (Bis zu 3000Lux benötigt für mache Pflanzen)
 Spannung aber schon an der Grenze -> für höhere Lux werte und genauere Messungen besseren Sensor kaufen.
+Funktion extrapoliert aber auch über 800Lux
 
 
