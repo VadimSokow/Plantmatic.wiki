@@ -86,5 +86,7 @@ https://cdn.shopify.com/s/files/1/1509/1638/files/Hygrometer_V1.2_Connection_Dia
 
 ![](https://www.berrybase.de/thumbnail/9e/25/2c/1729501851/KY-018LDRFotowiderstandsModulmitanalogemAusgang-111688_1920x1920.jpg?ts=1729501852)
 https://www.berrybase.de/ky-018-ldr-fotowiderstands-modul-mit-analogem-ausgang
+Sensor ist nicht perfekt linear (Siehe Dokumentation für die Kurve).
+Funktion in Device ist eine Annäherung durch eine lineare Funktion.
 
 
