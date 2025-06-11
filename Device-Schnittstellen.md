@@ -25,12 +25,12 @@ Config die erwartet wird. Zum Beispiel Nutzer ändert die Frequenz in der Messda
 ## Allgemeine Messages
 Methode mit der die aktuellen Messwerte an das IoTHub gesendet werden. 
 ```Json
-{
+{"NamePlant": {
 	"temperature_celsius": 23,
 	"humidity_percent": 55,
 	"soil_moisture_percent": 45,
 	"light_level_lux": 75,
-}
+}}
 ```
 ## Direct Methode
 Methode mit der man auf dem Client direkt eine Methode aufrufen kann. 
