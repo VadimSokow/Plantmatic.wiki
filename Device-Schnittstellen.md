@@ -30,7 +30,7 @@ Methode mit der die aktuellen Messwerte an das IoTHub gesendet werden.
 	"temperature_celsius": 23,
 	"humidity_percent": 55,
 	"soil_moisture_percent": 45,
-	"light_level_percent": 75,
+	"light_level_lux": 75,
 }
 ```
 ## Direct Methode
