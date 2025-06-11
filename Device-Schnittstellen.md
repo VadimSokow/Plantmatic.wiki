@@ -26,7 +26,6 @@ Config die erwartet wird. Zum Beispiel Nutzer ändert die Frequenz in der Messda
 Methode mit der die aktuellen Messwerte an das IoTHub gesendet werden. 
 ```Json
 {
-	"last_watered": Unix Timestamp 
 	"temperature_celsius": 23,
 	"humidity_percent": 55,
 	"soil_moisture_percent": 45,
