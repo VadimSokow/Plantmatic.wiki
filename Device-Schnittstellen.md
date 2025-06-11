@@ -94,4 +94,6 @@ Sensor hell nicht wirklich ausreichend für Pflanzen. (Bis zu 3000Lux benötigt 
 Spannung aber schon an der Grenze -> für höhere Lux werte und genauere Messungen besseren Sensor kaufen.
 Funktion extrapoliert aber auch über 800Lux
 
+Für Dokumentation:
+Pins für die Erweiterung von mehr als einer Pumpe, LED Ampel und Bodenfeuchtesensoren angeben.
 
