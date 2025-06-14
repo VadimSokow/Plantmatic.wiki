@@ -8,10 +8,10 @@ Aktuelle Config des Raspi.
 ```json
 {
 "HalloDrPflanzeMeinName" : {
-   "max_humidity" = 8,
-   "measuring_interval" = 10,
-   "min_humidity" = 40,
-   "slot_num" = 0,
+   "max_humidity" : 8,
+   "measuring_interval" : 10,
+   "min_humidity" : 40,
+   "slot_num" : 0,
    }
 }
 ```
