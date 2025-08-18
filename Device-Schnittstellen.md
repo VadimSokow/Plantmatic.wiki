@@ -18,7 +18,7 @@ Aktuelle Konfiguration der Pflanzen des Geräts.
 }
 ```
 ### Desired
-Config die erwartet wird. Zum Beispiel Nutzer ändert den Intervall in dem Messdaten der Pflanze ermittelt werden soll. 
+Konfiguration die erwartet wird. Zum Beispiel Nutzer ändert den Intervall in dem Messdaten der Pflanze ermittelt werden soll. 
 ```json
 {
   "$version": 81, 
