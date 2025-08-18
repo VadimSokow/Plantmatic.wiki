@@ -4,7 +4,7 @@
 ## Device Twin
 Zur Configuration des Raspi.
 ### Reported
-Aktuelle Config des Raspi.
+Aktuelle Konfiguration der Pflanzen des Geräts.
 ```json
 {
   "$version": 81, 
