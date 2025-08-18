@@ -6,12 +6,18 @@ Zur Configuration des Raspi.
 ### Reported
 Aktuelle Config des Raspi.
 ```json
-            "Pflanze": {
-                "max_humidity": 8,
-                "measuring_interval": 10,
-                "min_humidity": 40,
-                "slot_num": 0
-            }
+{
+  "$version": 81, 
+  "5d72abe1-e1e9-4b63-a630-21860e7af5a0": {
+    "maxSoilMoisture": 70, 
+    "maxTemperature": 28, 
+    "measuring_interval": 60, 
+    "minSoilMoisture": 40, 
+    "minTemperature": 18, 
+    "slot_num": 1
+  },
+    "6d72abe1-e1e9-4b63-a630-95827t7af5b6": null
+}
 ```
 ### Desired
 Config die erwartet wird. Zum Beispiel Nutzer ändert die Frequenz in der Messdaten gesendet werden sollen. 
