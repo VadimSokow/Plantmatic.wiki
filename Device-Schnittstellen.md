@@ -35,28 +35,28 @@ Konfiguration die erwartet wird. Zum Beispiel Nutzer ändert den Intervall in de
 ```
 <mark>max_light_level_percent","min_light_level_percent" Vielleicht mit LED Ring beeinflussbar.</mark>
 ## Allgemeine Messages
-Nachricht die die aktuellen Telemetriedaten einer Pflanze enthält. 
+Nachricht die die aktuellen Telemetriedaten einer Pflanze enthält. Fehlende Messwerte, beispielsweise durch fehlerhafte Sensoren, werden durch den Wert -999 ersetzt.
 
 ### Normale Nachricht
 ```Json
 {
   "5d72abe1-e1e9-4b63-a630-21860e7af5a0": {
-    "temperature_celsius": 20,
+    "temperature_celsius": 70,
     "humidity_percent": 10,
-    "soil_moisture_percent": 30,
-    "light_level_lux": 18
+    "soil_moisture_percent": 60,
+    "light_level_lux": 10
   }
 }
 ```
 
-### Nachricht mit fehlerhaften Sensoren 
+### Nachricht mit fehlerhaften Sensor
 ```Json
 {
   "5d72abe1-e1e9-4b63-a630-21860e7af5a0": {
-    "humidity_percent": -999,
+    "humidity_percent": 70,
     "temperature_celsius": -999,
-    "soil_moisture_percent": -999,
-    "light_level_lux": -999
+    "soil_moisture_percent": 60,
+    "light_level_lux": 10
   }
 }
 ```
