@@ -24,8 +24,10 @@ Konfiguration die erwartet wird. Zum Beispiel Nutzer ändert den Intervall in de
   "$version": 81, 
   "5d72abe1-e1e9-4b63-a630-21860e7af5a0": {
     "maxSoilMoisture": 70, 
+    "maxTemperature": 28, 
     "measuring_interval": 60, 
     "minSoilMoisture": 40, 
+    "minTemperature": 18, 
     "slot_num": 1
   },
     "6d72abe1-e1e9-4b63-a630-95827t7af5b6": null
@@ -42,24 +44,6 @@ Methode mit der die aktuellen Messwerte an das IoTHub gesendet werden.
 	"light_level_lux": 75,
 }}
 ```
-## Direct Methode
-Methode mit der man auf dem Client direkt eine Methode aufrufen kann. 
-
-- Bewässerung für Sekunden:
-	- name: ???
-	- payload: ???
-		
-- Bewässerung bis Feuchtigkeit:
-	- name: ???
-	- payload: ???
-		
-- Response (direkt nach Erhalt der Request, wartet nicht bis fertig bewässert!)
-	Status 200 -> ok
-	Status 404 -> Methoden name Falsch
-	Status 400  -> Payload ist defekt (Bad Request)
-
-
-
 
 # Datentypen und Einheiten
 
