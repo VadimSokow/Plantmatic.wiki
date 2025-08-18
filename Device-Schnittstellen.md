@@ -37,12 +37,16 @@ Konfiguration die erwartet wird. Zum Beispiel Nutzer ändert den Intervall in de
 ## Allgemeine Messages
 Methode mit der die aktuellen Messwerte an das IoTHub gesendet werden. 
 ```Json
-{"NamePlant": {
-	"temperature_celsius": 23,
-	"humidity_percent": 55,
-	"soil_moisture_percent": 45,
-	"light_level_lux": 75,
-}}
+```python
+{
+  "5d72abe1-e1e9-4b63-a630-21860e7af5a0": {
+    "humidity_percent": -999,
+    "temperature_celsius": -999,
+    "soil_moisture_percent": -999,
+    "light_level_lux": -999
+  }
+}
+```
 ```
 
 # Datentypen und Einheiten
